@@ -13,6 +13,12 @@ By the end of Lab 1, students will be able to:
 3. Evaluate whether reflection feedback makes a model-generated report more evidence-bounded.
 4. Explain remaining uncertainty and identify a forensic judgment that requires human review.
 
+## Before Running the Notebook: Group Evidence Analysis
+
+> **Stop: complete the group activity first.**
+>
+> Before reading the case interpretation below or opening `03_lab_notebook.ipynb`, complete the 35-minute [Pre-Reflection Group Evidence Analysis](./classroom_activities/02a_pre_reflection_group_activity.md). Work only from the raw files in `data/`. Preserve your answers as a human-generated baseline for evaluating the model's draft, critique, and revision.
+
 ## The General Reflection Pattern
 
 The animation below shows the general Reflection Pattern: generate an answer, critique it, and revise it. In this lab, that general loop is narrowed to evidence-bounded forensic reporting.
